@@ -1,5 +1,5 @@
 deepgram-captions==1.0.6
 deepgram-sdk==2.12.0
 pytube==15.0.0
-streamlit==1.28.1
+streamlit==1.54.0
 streamlit-player==0.1.5
